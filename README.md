@@ -1,4 +1,4 @@
-# Salut, je suis Martin
+# Salut, je suis Martin CUINET
 
 Étudiant en 3ᵉ année de **BUT Informatique** à l'IUT Nord Franche-Comté (Belfort), parcours Réalisation d'applications.
 J'aime créer des applications, des sites web et des programmes simples à utiliser et fiables.
